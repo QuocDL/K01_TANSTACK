@@ -1,20 +1,11 @@
 import type { RouteObject } from "react-router";
-import ManageStudents from "../pages/ManageStudents/ManageStudents";
-import CreateStudents from "../pages/ManageStudents/CreateStudents";
+import HomePage from "../pages/Home";
 
 const PublicRoutes: RouteObject[] = [
   {
     path: "/",
-    element: <ManageStudents />,
+    element: <HomePage />,
   },
-  {
-    path: '/create',
-    element: <CreateStudents/>
-  },
-    {
-    path: '/update/:id',
-    element: <CreateStudents/>
-  }
 ];
 
 export default PublicRoutes;
