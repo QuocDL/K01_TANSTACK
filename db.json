@@ -2,23 +2,98 @@
   "products": [
     {
       "id": "49.308253808432546",
-      "name": "san pham test",
-      "price": 2000
+      "name": "Javascripts",
+      "class": "K08"
     },
     {
       "id": "59.89246265775778",
-      "name": "san pham test",
-      "price": 2000
+      "name": "san pham test 2",
+      "price": 1550
     },
     {
       "id": "28.271122985102526",
-      "name": "san pham test",
-      "price": 2000
+      "name": "san pham test 3",
+      "price": 3000
     },
     {
       "id": "77.10564231661023",
-      "name": "san pham test",
-      "price": 2000
+      "name": "san pham test 4",
+      "price": 4000
+    },
+    {
+      "id": "632f",
+      "name": "Cương đẹp trai ",
+      "class": "K03"
+    },
+    {
+      "id": "b77a",
+      "name": "Cương đẹp trai ",
+      "class": "K04"
+    },
+    {
+      "id": "9e43",
+      "name": "Hiếu thứ 2",
+      "class": "K04"
+    },
+    {
+      "id": "9a1e",
+      "name": "Hiếu thứ 2",
+      "class": "K05"
+    },
+    {
+      "id": "d21c",
+      "name": "Tú nhiễu",
+      "class": "K08"
+    },
+    {
+      "id": "21b0",
+      "name": "Đạt mõm",
+      "class": "k09\\"
+    },
+    {
+      "id": "2cb5",
+      "name": "Sơn AI ",
+      "class": "K10"
+    },
+    {
+      "id": "fa7a",
+      "name": "Quốc test",
+      "class": "K01"
+    },
+    {
+      "id": "cbb1",
+      "name": "Dương máy nóng",
+      "class": "K11"
+    },
+    {
+      "id": "91c8",
+      "name": "Son DOCUMENT",
+      "class": "k12"
+    },
+    {
+      "id": "5ae5",
+      "name": "Quốc",
+      "class": "K082"
+    },
+    {
+      "id": "fe59",
+      "name": "Kiên",
+      "class": "k09"
+    },
+    {
+      "id": "6d79",
+      "name": "J97",
+      "class": "k99"
+    },
+    {
+      "id": "9f97",
+      "name": "MONO",
+      "class": "K97"
+    },
+    {
+      "id": "ee55",
+      "name": "HIHI",
+      "class": "K77"
     }
   ]
 }
