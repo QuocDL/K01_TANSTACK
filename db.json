@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": "49.308253808432546",
+      "name": "san pham test",
+      "price": 2000
+    },
+    {
+      "id": "59.89246265775778",
+      "name": "san pham test",
+      "price": 2000
+    },
+    {
+      "id": "28.271122985102526",
+      "name": "san pham test",
+      "price": 2000
+    },
+    {
+      "id": "77.10564231661023",
+      "name": "san pham test",
+      "price": 2000
+    }
+  ]
+}
